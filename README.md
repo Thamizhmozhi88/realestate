@@ -13,9 +13,10 @@ Overview:
 
 
 🛠️ Tech Stack
-      - Frontend: React, JSX, CSS
+      - Frontend: React, JSX, CSS, HTML, JavaScript
       - Routing: React Router
       - Charts: react-chartjs-2
       - Build Tool: Vite
       - Version Control: Git & GitHub
+
 
